@@ -1,0 +1,37 @@
+body {
+    background:  linear-gradient(rgba(255,255,255,0.1)), url(images/code.webp);
+    background-size: 100vw 100vh;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+h1 {
+    color: white;
+    margin-top: 40px;
+}
+
+#count {
+    margin: 0;
+    font-size: 50px;
+}
+
+.inc-btn {
+    background-color: black;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    margin-top: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#saveEl {
+    color: white;
+    font-weight: bold;
+}
